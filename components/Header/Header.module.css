@@ -1,0 +1,21 @@
+.title {
+  margin: 0;
+  padding: 30px 20px;
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
+  line-height: 1.2;
+  letter-spacing: 0.5px;
+  text-align: center;
+  background-color: var(--dark-color);
+  border-radius: var(--border-radius-standard);
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 600px) {
+  .title {
+    padding: 25px 15px;
+    font-size: 23px;
+    line-height: 1.3;
+  }
+}

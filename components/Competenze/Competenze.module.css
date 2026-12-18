@@ -1,0 +1,84 @@
+.competenze {
+  padding: 35px;
+  text-align: center;
+  background-color: white;
+  border-radius: var(--border-radius-standard);
+}
+
+.title {
+  margin: 0 0 30px;
+  color: var(--dark-color);
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.card {
+  padding: 25px 20px;
+  background-color: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.cardTitle {
+  margin: 0 0 12px;
+  color: var(--dark-color);
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.cardText {
+  margin: 0;
+  color: #475569;
+  font-size: 14px;
+}
+
+.link {
+  display: inline-block;
+  padding: 12px 22px;
+  color: white;
+  font-weight: bold;
+  background-color: darkgreen;
+  border-radius: 6px;
+}
+
+.link:hover {
+  color: white;
+  background-color: forestgreen;
+}
+
+@media (max-width: 600px) {
+  .competenze {
+    padding: 25px 20px;
+  }
+
+  .title {
+    margin-bottom: 22px;
+    font-size: 22px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-bottom: 25px;
+  }
+
+  .card {
+    padding: 20px 15px;
+  }
+
+  .cardTitle {
+    font-size: 17px;
+  }
+
+  .link {
+    display: block;
+    width: 100%;
+  }
+}

@@ -1,0 +1,104 @@
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  color: var(--foreground);
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+
+.textarea {
+  resize: vertical;
+}
+
+.input:focus,
+.textarea:focus {
+  border-color: var(--primary-color);
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+.inputError {
+  background-color: #fff0f0;
+  border: 2px solid red;
+}
+
+.counter {
+  margin: -5px 0 10px;
+  color: gray;
+  font-size: 13px;
+  text-align: right;
+}
+
+.error {
+  margin: 0 0 10px;
+  text-align: center;
+}
+
+.conferma {
+  padding: 25px;
+  text-align: center;
+  background-color: #f2f6f2;
+  border-left: 4px solid var(--primary-color);
+  border-radius: 8px;
+}
+
+.confermaTitle {
+  margin: 0 0 15px;
+  color: var(--primary-color);
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.confermaText {
+  margin: 0 0 15px;
+  font-size: 17px;
+}
+
+@media (max-width: 600px) {
+  .input,
+  .textarea {
+    margin-bottom: 12px;
+    padding: 13px;
+    color: var(--dark-color);
+    font-size: 16px;
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+  }
+
+  .input:focus,
+  .textarea:focus {
+    border-color: var(--dark-color);
+    outline-color: var(--dark-color);
+  }
+
+  .inputError,
+  .inputError:focus {
+    background-color: #fff0f0;
+    border: 2px solid red;
+  }
+
+  .conferma {
+    padding: 15px;
+  }
+
+  .confermaTitle {
+    font-size: 21px;
+  }
+
+  .confermaText {
+    font-size: 16px;
+  }
+}

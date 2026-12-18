@@ -1,0 +1,29 @@
+.contenuto {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 300px;
+  padding: var(--spacing-standard);
+  background-color: white;
+  border-radius: var(--border-radius-standard);
+}
+
+.title {
+  margin: 0;
+  color: var(--primary-color);
+  font-size: 24px;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .contenuto {
+    min-height: auto;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  }
+
+  .title {
+    color: var(--dark-color);
+    font-size: 22px;
+  }
+}
